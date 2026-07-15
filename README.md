@@ -88,6 +88,13 @@ The analysis focuses on answering questions such as:
 - What does BMI distribution look like in the patient set?
 - How do smoking and cancer history relate to diagnosis?
 
+##  Interactive Dashboard
+
+View the interactive Looker Studio dashboard here:
+
+https://datastudio.google.com/reporting/86a3ffa1-02f2-42c2-8f1b-66371ec5bdec
+
+
 ## Author
 
 Madhura Borikar
