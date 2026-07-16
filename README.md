@@ -97,4 +97,9 @@ https://datastudio.google.com/reporting/86a3ffa1-02f2-42c2-8f1b-66371ec5bdec
 
 ## Author
 
-Madhura Borikar
+**Madhura Borikar**
+B.Tech Computer Science & Engineering
+Python • Data Analytics • Data Visualization • Looker Studio
+
+---
+ If you found this project helpful, don't forget to star the repository!
